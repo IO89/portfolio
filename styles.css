@@ -114,7 +114,7 @@ nav [class*="fa-"]:hover {
     display: block;
 }
 #intro h2{
-    font-size: clamp(2.5rem, 8vw, 4rem);
+    font-size: clamp(2rem, 6vw, 3.25rem);
     font-weight: normal ;
 }
 /* Contact section  */
@@ -144,32 +144,27 @@ nav [class*="fa-"]:hover {
     color: var(--dkblue);
 }
 
-/* Skills, experience and project sections */
+/* Skills and experience sections */
 #skills,
-#experience,
-#projects {
+#experience {
     padding: 4rem 1rem;
     max-width: 1200px;
     margin: 0 auto;
 }
 #skills h2,
-#experience h2,
-#projects h2 {
+#experience h2 {
     font-size: 2.5rem;
     margin-bottom: calc(2.5rem * 1.5);
 }
-#experience h3,
-#projects h3{
+#experience h3{
     color: var(--ltgreen);
     margin-top: calc(2.5rem * 1.5);
 }
-#experience article > h3:first-child,
-#projects article > h3:first-child {
+#experience article > h3:first-child {
     margin-top: 0;
 }
 #skills h4,
-#experience h4,
-#projects h4{
+#experience h4{
     font-size: 1rem;
     font-family: var(--mono);
     margin: 1rem 0 0.5rem 0;
