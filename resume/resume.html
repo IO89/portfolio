@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ivan Osipov — Resume</title>
+<style>
+@page { size: A4; margin: 14mm 15mm; }
+body { font: 9.6pt/1.38 Helvetica, Arial, sans-serif; color: #111; margin: 0; }
+a { color: inherit; }
+h1 { font-size: 23pt; margin: 0; }
+.headline { font-size: 12pt; font-weight: bold; margin: 2px 0 4px; }
+.contact { margin: 0; font-size: 9pt; color: #333; }
+h2 { font-size: 10.5pt; text-transform: uppercase; letter-spacing: .05em; border-bottom: 1.5px solid #111; padding-bottom: 2px; margin: 12px 0 6px; break-after: avoid; }
+h3 { font-size: 10pt; margin: 0; }
+.light { font-weight: normal; }
+.row { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
+.dates { font-size: 9pt; color: #333; white-space: nowrap; }
+.job { margin-bottom: 8px; break-inside: avoid; }
+ul { margin: 3px 0; padding-left: 15px; }
+p { margin: 0 0 3px; }
+.tech { font-size: 8.8pt; color: #333; }
+</style>
+</head>
+<body>
+<h1>Ivan Osipov</h1>
+<p class="headline">Senior Full-Stack Developer · AI-Native Products</p>
+<p class="contact">Paris, France · EU citizen · <a href="mailto:ivan.osx@proton.me">ivan.osx@proton.me</a></p>
+<p class="contact">LinkedIn: <a href="https://www.linkedin.com/in/ivan-osipov-5a020343/">linkedin.com/in/ivan-osipov-5a020343</a> · GitHub: <a href="https://github.com/IO89">github.com/IO89</a> · Web: <a href="https://io89.github.io/portfolio/">io89.github.io/portfolio</a></p>
+<h2>Summary</h2>
+<p>Full-stack developer with 8+ years of experience shipping products end to end: mobile and web apps, backends, infrastructure and AI pipelines. Currently building voice AI for agriculture at Tellia and co-founding Mamagayo, a voice AI French tutor. Practical about LLM failure modes (hallucinations, latency, regressions) and how to measure them with evals, golden datasets and telemetry.</p>
+<h2>Skills</h2>
+<p><b>AI:</b> LLM pipelines, Voice AI agents, Speech-to-text / text-to-speech, LLM evals (promptfoo), Golden datasets, LLM-as-judge, Prompt engineering, Data extraction, Azure OpenAI, Vapi</p>
+<p><b>Backend:</b> Node.js, Next.js, PostgreSQL, Supabase, MongoDB, DynamoDB, GraphQL, Hasura, BullMQ, Server-sent events</p>
+<p><b>Frontend:</b> React, TypeScript, Redux, TanStack, Apollo Client</p>
+<p><b>Mobile:</b> React Native, Expo, EAS, Fastlane, Reanimated, Offline-first architecture, Apple Health / Google Fit, Firebase, Realm</p>
+<p><b>Cloud / DevOps:</b> AWS, GCP, Terraform, Docker, GitHub Actions (CI/CD), Grafana</p>
+<p><b>Testing:</b> Jest, Maestro (end-to-end mobile)</p>
+<p><b>CMS:</b> Contentful, Sanity</p>
+<h2>Experience</h2>
+<div class="job"><div class="row"><h3>Tellia <span class="light">— Mobile Developer</span></h3><span class="dates">February 2026 – Present</span></div>
+<ul><li>Build across the stack of Tellia's voice AI platform for agriculture, which turns field workers' calls, messages and photos into organized reports and tasks.</li><li>Built parts of the AI data processing behind it: transcript preprocessing, data extraction and LLM report generation, including preventing hallucinated titles on empty transcripts.</li><li>Moved chat-initiated report generation into background jobs with idempotency and failure recovery, so it no longer depends on an open client connection.</li><li>Set up infrastructure and servers, including Terraform-managed cloud resources and Grafana dashboards.</li><li>Shipped and own the offline-first iOS and Android app (React Native, Expo) with a voice AI agent: features, performance and releases, with a crash-free rate above 98%.</li><li>Built end-to-end tests with Maestro in GitHub Actions CI, plus the marketing website and design work.</li></ul>
+<p class="tech"><b>Tech:</b> TypeScript, Node.js, MongoDB, BullMQ, Vapi, Terraform, Grafana, React Native, Expo, Maestro, GitHub Actions</p></div>
+<div class="job"><div class="row"><h3>Mamagayo <span class="light">· <a href="https://www.mamagayo.app/">mamagayo.app</a></span> <span class="light">— Co-founder</span></h3><span class="dates">March 2026 – Present</span></div>
+<ul><li>Co-founded Mamagayo, where learners practice real-life French scenarios in spoken conversations with an AI tutor. I build the mobile app and the AI pipeline.</li><li>Built the voice pipeline (speech-to-text, LLM tutor, text-to-speech) streaming to the app, with latency tracked per stage down to time-to-first-audio.</li><li>Built evals with promptfoo: a golden set of 30+ cases run through the production prompts, deterministic checks as the gate and LLM judges, on a separate model, as an advisory signal.</li></ul>
+<p class="tech"><b>Tech:</b> React Native, Expo, TypeScript, Next.js, Supabase, PostgreSQL, Azure OpenAI, promptfoo, Jest</p></div>
+<div class="job"><div class="row"><h3>Fortum <span class="light">— Software Developer</span></h3><span class="dates">January 2025 – February 2026</span></div>
+<ul><li>Built and improved Fortum's customer-facing mobile app for electricity spot price tracking.</li><li>Integrated smart services for efficient EV charging and optimized household heating.</li></ul>
+<p class="tech"><b>Tech:</b> React Native, TypeScript, Node.js, GraphQL, Reanimated, Contentful, Firebase</p></div>
+<div class="job"><div class="row"><h3>Phaver <span class="light">— Freelance Software Developer</span></h3><span class="dates">June 2024 – November 2025</span></div>
+<ul><li>Built features for a Web3 social media app integrating the Lens and Farcaster protocols: posts, follows and community discussions on user-owned social graphs.</li><li>Worked across the app and backend services to deliver one experience across multiple protocols, designing for a fast-changing ecosystem.</li></ul>
+<p class="tech"><b>Tech:</b> React Native, Expo, TypeScript, Reanimated, Node.js, PostgreSQL, GraphQL, Hasura</p></div>
+<div class="job"><div class="row"><h3>Hormona <span class="light">— Freelance Software Developer</span></h3><span class="dates">October 2023 – June 2024</span></div>
+<ul><li>Built features and maintained the codebase of a cross-platform hormonal health app at Hormona. Focused on reducing tech debt and improving code quality.</li><li>Improved Android performance, which increased the Play Store rating by 20%.</li><li>Built in-app community features and an educational content system on Contentful CMS.</li><li>Worked closely with designers on the UI.</li></ul>
+<p class="tech"><b>Tech:</b> React Native, Expo, TypeScript, Redux, Reanimated, Node.js, PostgreSQL, Contentful</p></div>
+<div class="job"><div class="row"><h3>Veri <span class="light">— Software Developer</span></h3><span class="dates">September 2021 – October 2023</span></div>
+<ul><li>Built features for a metabolic health app at Veri that reads continuous glucose (CGM) data and shows glucose response to foods.</li><li>Built the educational content system on Sanity CMS and integrated a nutritional database for food insights.</li><li>Synced sleep and activity tracking with Apple Health and Google Fit.</li></ul>
+<p class="tech"><b>Tech:</b> React Native, TypeScript, Reanimated, Node.js, PostgreSQL, GraphQL, Realm, Sanity</p></div>
+<div class="job"><div class="row"><h3>Aiven <span class="light">— Software Developer</span></h3><span class="dates">February 2021 – October 2021</span></div>
+<ul><li>Built UI features for the customer-facing web console of Aiven for managing and monitoring cloud resources, mirroring capabilities of the Aiven CLI.</li></ul>
+<p class="tech"><b>Tech:</b> React, Redux, TypeScript, Python</p></div>
+<div class="job"><div class="row"><h3>Futurice <span class="light">— Software Developer (intern until Feb 2019)</span></h3><span class="dates">August 2018 – February 2021</span></div>
+<ul><li>Delivered full-stack web applications for clients of Futurice in automotive, media/advertising, and recycling/waste management.</li><li>Recycling: web app for registering items at a recycling center (photos, weight, measurements) to streamline intake.</li><li>Automotive: car-sharing web app for renting cars.</li><li>Media: tool to create and automate ad campaigns, integrated with a social media platform's API.</li></ul>
+<p class="tech"><b>Tech:</b> React, React Native, Redux, TypeScript, Node.js, AWS, GCP, Terraform</p></div>
+<h2>Languages</h2>
+<p>English · French (learning)</p>
+</body>
+</html>
