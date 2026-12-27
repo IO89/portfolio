@@ -163,14 +163,10 @@ nav [class*="fa-"]:hover {
 #experience article > h3:first-child {
     margin-top: 0;
 }
-#skills h4,
 #experience h4{
     font-size: 1rem;
     font-family: var(--mono);
     margin: 1rem 0 0.5rem 0;
-}
-#skills h2 + h4 {
-    margin-top: 0;
 }
 /* technology chips */
 ul.tech{
@@ -182,6 +178,39 @@ ul.tech{
     justify-content: flex-start;
     gap: 1rem;
     font-size: 1rem;
+}
+/* skills: category label beside its chips */
+.skill-group {
+    border-top: 1px solid rgba(214, 213, 142, 0.25);
+    padding: 1.25rem 0;
+}
+.skill-group h3 {
+    color: var(--ltgreen);
+    font-family: var(--mono);
+    font-size: 1.1rem;
+    margin-bottom: 0.75rem;
+}
+.skill-group ul.tech {
+    gap: 0.5rem;
+}
+.skill-group li {
+    background-color: var(--black);
+    border-radius: 6px;
+    padding: 0.4rem 0.75rem;
+}
+.skill-group.focus li {
+    background-color: var(--green);
+    color: var(--black);
+}
+@media (min-width: 800px) {
+    .skill-group {
+        display: grid;
+        grid-template-columns: 12rem 1fr;
+        gap: 1.5rem;
+    }
+    .skill-group h3 {
+        margin: 0.35rem 0 0;
+    }
 }
 /* role title and dates under the company name */
 .role-meta {
